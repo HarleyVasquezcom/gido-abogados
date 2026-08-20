@@ -22,6 +22,12 @@ const config: Config = {
           secondary: '#4A5568',
           muted: '#718096',
         },
+        status: {
+          success: '#2D7D46',
+          warning: '#D4820A',
+          error: '#C53030',
+          info: '#2C6FBF',
+        },
       },
       fontFamily: {
         display: ['var(--font-display)', 'sans-serif'],
@@ -35,6 +41,10 @@ const config: Config = {
         h2: ['2rem', { lineHeight: '1.25', fontWeight: '600' }],
         h3: ['1.5rem', { lineHeight: '1.3', fontWeight: '500' }],
         h4: ['1.25rem', { lineHeight: '1.4', fontWeight: '500' }],
+        'body-lg': ['1.125rem', { lineHeight: '1.7', fontWeight: '400' }],
+        body: ['1rem', { lineHeight: '1.7', fontWeight: '400' }],
+        sm: ['0.875rem', { lineHeight: '1.5', fontWeight: '400' }],
+        legal: ['0.875rem', { lineHeight: '1.6', fontWeight: '400' }],
       },
       boxShadow: {
         card: '0 2px 16px rgba(44, 111, 191, 0.08)',
