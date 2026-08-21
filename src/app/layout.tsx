@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import { Montserrat, DM_Sans, Inter, Source_Serif_4 } from 'next/font/google'
+import { Toaster } from 'sonner'
+import { WhatsAppButton } from '@/components/ui/WhatsAppButton'
 import './globals.css'
 
 const montserrat = Montserrat({
@@ -52,7 +54,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="es-CO">
       <body className={`${montserrat.variable} ${dmSans.variable} ${inter.variable} ${sourceSerif.variable} font-body`}>
+        <Toaster position="top-right" />
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   )
